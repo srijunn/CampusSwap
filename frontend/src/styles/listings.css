@@ -1,0 +1,49 @@
+/* listings.css — shared listing utility styles */
+/* Most styles are now in Browse.css for cohesion */
+/* This file is kept for backward compatibility */
+
+.listings-container {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.browse-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 2rem 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.browse-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0f1f3d;
+  letter-spacing: -0.02em;
+}
+
+.add-item-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0f1f3d;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.add-item-btn:hover {
+  background: #1A3263;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(26,50,99,0.25);
+}

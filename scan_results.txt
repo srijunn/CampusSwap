@@ -1,0 +1,139 @@
+[README.md:8] [Marker] Matched 'college' in line: > A full-stack peer-to-peer marketplace platform specifically designed for verified college students to buy, sell, and exchange items within their campus community.
+[README.md:14] [Marker] Matched 'Project' in line: - [Project Overview](#project-overview)
+[README.md:16] [Marker] Matched 'Project' in line: - [Project Architecture](#project-architecture)
+[README.md:31] [Marker] Matched 'Project' in line: ## 🎯 Project Overview
+[README.md:33] [Marker] Matched 'college' in line: **CampusSwap** is a trusted digital marketplace that connects verified college students to trade academic resources, electronics, housing opportunities, and services within their campus ecosystem. The platform eliminates the trust deficit of general marketplaces by requiring college email verification and implementing a structured booking system.
+[README.md:42] [Marker] Matched 'College' in line: - College students looking to buy/sell used textbooks and notes
+[README.md:57] [Marker] Matched 'college' in line: | Registration | Email, name, phone, college ID validation |
+[README.md:90] [Marker] Matched 'Project' in line: ## 🏗 Project Architecture
+[README.md:217] [Marker] Matched 'college' in line: - college, department, bio, semester, graduationYear
+[README.md:265] [Email] Found emails: john@college.edu in line: "email": "john@college.edu",
+[README.md:265] [Marker] Matched 'college' in line: "email": "john@college.edu",
+[README.md:279] [Email] Found emails: john@college.edu in line: "email": "john@college.edu",
+[README.md:279] [Marker] Matched 'college' in line: "email": "john@college.edu",
+[README.md:587] [Marker] Matched 'College' in line: 5. **Email OTP Verification** - College email verification system
+[README.md:608] [Marker] Matched 'project' in line: The project demonstrates professional-grade coding practices including MVC architecture, middleware patterns, Context API state management, and secure authentication flows.
+[README.md:612] [Marker] Matched 'Project' in line: **Project Status:** 🟢 Production Ready
+[README.md:613] [Marker] Matched 'pbl' in line: **Live Demo:** [https://pbl-project-wine.vercel.app/]
+[README.md:613] [Marker] Matched 'project' in line: **Live Demo:** [https://pbl-project-wine.vercel.app/]
+[README.md:613] [Marker] Matched 'vercel.app' in line: **Live Demo:** [https://pbl-project-wine.vercel.app/]
+[backend\package.json:11] [Marker] Matched 'author' in line: "author": "",
+[backend\controllers\authController.js:123] [Marker] Matched 'college' in line: college,
+[backend\controllers\authController.js:142] [Marker] Matched 'college' in line: if (college !== undefined) user.college = college;
+[backend\models\User.js:38] [Marker] Matched 'college' in line: college: {
+[backend\routes\userRoutes.js:25] [Marker] Matched 'college' in line: const { name, email, phone, college, semester } = req.body;
+[backend\routes\userRoutes.js:32] [Marker] Matched 'college' in line: if (college) updateFields.college = college;
+[frontend\.gitignore:1] [Marker] Matched 'github.com/articles/ignoring' in line: # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+[frontend\README.md:3] [Marker] Matched 'project' in line: This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[frontend\README.md:3] [Marker] Matched 'github.com/facebook/create' in line: This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[frontend\README.md:7] [Marker] Matched 'project' in line: In the project directory, you can run:
+[frontend\README.md:36] [Marker] Matched 'project' in line: If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+[frontend\README.md:38] [Marker] Matched 'project' in line: Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+[frontend\src\api\axios.js:5] [Marker] Matched 'pbl' in line: baseURL: "https://pbl-project-w4f9.onrender.com/api", // Change to your local backend URL
+[frontend\src\api\axios.js:5] [Marker] Matched 'project' in line: baseURL: "https://pbl-project-w4f9.onrender.com/api", // Change to your local backend URL
+[frontend\src\pages\Browse.jsx:17] [Email] Found emails: arjun@bits.ac.in in line: contact: { name: "Arjun Mehta", phone: "9812345678", whatsapp: "9812345678", email: "arjun@bits.ac.in", preferMode: "WhatsApp", availability: "Weekdays after 5 PM" },
+[frontend\src\pages\Browse.jsx:24] [Email] Found emails: priya@vit.ac.in in line: contact: { name: "Priya Nair", phone: "9876543210", whatsapp: "", email: "priya@vit.ac.in", preferMode: "Phone Call", availability: "Anytime on weekends" },
+[frontend\src\pages\Browse.jsx:38] [Email] Found emails: sneha@iitb.ac.in in line: contact: { name: "Sneha Kulkarni", phone: "9001234567", whatsapp: "9001234567", email: "sneha@iitb.ac.in", preferMode: "In-person only", availability: "Campus only — near Library" },
+[frontend\src\pages\Browse.jsx:45] [Email] Found emails: vikram@mitpune.edu.in in line: contact: { name: "Vikram Rao", phone: "9123456780", whatsapp: "9123456780", email: "vikram@mitpune.edu.in", preferMode: "WhatsApp", availability: "Evenings after 6 PM" },
+[frontend\src\pages\Browse.jsx:52] [Email] Found emails: ananya@iiit.ac.in in line: contact: { name: "Ananya Singh", phone: "9345678901", whatsapp: "9345678901", email: "ananya@iiit.ac.in", preferMode: "Email", availability: "Flexible — book a slot" },
+[frontend\src\pages\CreateListing.jsx:620] [Marker] Matched 'author' in line: placeholder="Describe the condition, what's included, any known issues, edition, author…"
+[frontend\src\pages\Dashboard.jsx:80] [Marker] Matched 'project' in line: desc: "Offer or request tutoring, project help, and academic services from verified peers.",
+[frontend\src\pages\Dashboard.jsx:89] [Marker] Matched 'college' in line: desc: "Find sublets, roommate listings, and off-campus housing trusted within your college network.",
+[frontend\src\pages\Dashboard.jsx:98] [Marker] Matched 'college' in line: desc: "Promote campus events, sell tickets, and discover what's happening in your college community.",
+[frontend\src\pages\Dashboard.jsx:107] [Marker] Matched 'college' in line: desc: "Every user is verified with a college email. Trade confidently within your campus network.",
+[frontend\src\pages\Dashboard.jsx:112] [Marker] Matched 'college' in line: { num: "01", title: "Create Your Account", desc: "Sign up with your official college email to join your campus marketplace instantly." },
+[frontend\src\pages\Dashboard.jsx:131] [Marker] Matched 'college' in line: quote: "The platform feels professional. Knowing everyone is college-verified makes you actually trust the listings.",
+[frontend\src\pages\Dashboard.jsx:266] [Marker] Matched 'college' in line: Buy, sell, and connect within your verified college network.
+[frontend\src\pages\Dashboard.jsx:294] [Marker] Matched 'University' in line: <div className="vc-header-sub">3rd Sem · Pune University</div>
+[frontend\src\pages\Dashboard.jsx:416] [Marker] Matched 'college' in line: where every transaction happens between real, college-authenticated peers.
+[frontend\src\pages\Dashboard.jsx:432] [Marker] Matched 'College' in line: <p>College email required. Every user is authenticated.</p>
+[frontend\src\pages\Dashboard.jsx:568] [Marker] Matched 'college' in line: Have a question, feedback, or want to bring Campus Swap to your college?
+[frontend\src\pages\Dashboard.jsx:576] [Email] Found emails: support@campusswap.in in line: <span>support@campusswap.in</span>
+[frontend\src\pages\Dashboard.jsx:599] [Marker] Matched 'group' in line: <div className="cf-group">
+[frontend\src\pages\Dashboard.jsx:610] [Marker] Matched 'group' in line: <div className="cf-group">
+[frontend\src\pages\Dashboard.jsx:615] [Email] Found emails: your@email.com in line: placeholder="your@email.com"
+[frontend\src\pages\Dashboard.jsx:622] [Marker] Matched 'group' in line: <div className="cf-group">
+[frontend\src\pages\Dashboard.jsx:656] [Marker] Matched 'college' in line: <p>India's trusted marketplace<br />for college students.</p>
+[frontend\src\pages\ForgotPassword.jsx:124] [Marker] Matched 'college' in line: ? "Enter your college email and we'll send you a reset link"
+[frontend\src\pages\ForgotPassword.jsx:145] [Marker] Matched 'group' in line: className="form-group"
+[frontend\src\pages\ForgotPassword.jsx:150] [Marker] Matched 'College' in line: <label htmlFor="email">College Email</label>
+[frontend\src\pages\ForgotPassword.jsx:155] [Email] Found emails: your.name@college.edu in line: placeholder="your.name@college.edu"
+[frontend\src\pages\ForgotPassword.jsx:155] [Marker] Matched 'college' in line: placeholder="your.name@college.edu"
+[frontend\src\pages\ListingDetail.jsx:410] [Marker] Matched 'Member' in line: <span>Member since {new Date(listing.createdAt).getFullYear()}</span>
+[frontend\src\pages\Login.jsx:117] [Marker] Matched 'group' in line: className="form-group"
+[frontend\src\pages\Login.jsx:122] [Marker] Matched 'College' in line: <label htmlFor="email">College Email</label>
+[frontend\src\pages\Login.jsx:127] [Email] Found emails: your.name@college.edu in line: placeholder="your.name@college.edu"
+[frontend\src\pages\Login.jsx:127] [Marker] Matched 'college' in line: placeholder="your.name@college.edu"
+[frontend\src\pages\Login.jsx:156] [Marker] Matched 'group' in line: className="form-group"
+[frontend\src\pages\Profile.jsx:18] [Marker] Matched 'college' in line: college: "",
+[frontend\src\pages\Profile.jsx:58] [Marker] Matched 'college' in line: college: profileRes.data.college || "",
+[frontend\src\pages\Profile.jsx:85] [Marker] Matched 'college' in line: college: "",
+[frontend\src\pages\Profile.jsx:98] [Marker] Matched 'college' in line: college: userData.college || "",
+[frontend\src\pages\Profile.jsx:157] [Marker] Matched 'college' in line: if (formData.college && formData.college.length < 3) {
+[frontend\src\pages\Profile.jsx:158] [Marker] Matched 'college' in line: errors.college = "College name must be at least 3 characters";
+[frontend\src\pages\Profile.jsx:236] [Marker] Matched 'college' in line: college: user.college || "",
+[frontend\src\pages\Profile.jsx:269] [Marker] Matched 'college' in line: college: formData.college,
+[frontend\src\pages\Profile.jsx:288] [Marker] Matched 'college' in line: college: updatedUser.college || "",
+[frontend\src\pages\Profile.jsx:316] [Marker] Matched 'college' in line: college: updatedUser.college || "",
+[frontend\src\pages\Profile.jsx:507] [Marker] Matched 'college' in line: {(user.college || user.department) && (
+[frontend\src\pages\Profile.jsx:512] [Marker] Matched 'college' in line: {user.college}
+[frontend\src\pages\Profile.jsx:782] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:796] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:809] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:823] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:824] [Marker] Matched 'college' in line: <label htmlFor="college">College/University</label>
+[frontend\src\pages\Profile.jsx:824] [Marker] Matched 'University' in line: <label htmlFor="college">College/University</label>
+[frontend\src\pages\Profile.jsx:827] [Marker] Matched 'college' in line: id="college"
+[frontend\src\pages\Profile.jsx:828] [Marker] Matched 'college' in line: name="college"
+[frontend\src\pages\Profile.jsx:829] [Marker] Matched 'college' in line: value={formData.college}
+[frontend\src\pages\Profile.jsx:831] [Marker] Matched 'college' in line: placeholder="Enter your college name"
+[frontend\src\pages\Profile.jsx:832] [Marker] Matched 'college' in line: className={formErrors.college ? "error" : ""}
+[frontend\src\pages\Profile.jsx:834] [Marker] Matched 'college' in line: {formErrors.college && <span className="field-error">{formErrors.college}</span>}
+[frontend\src\pages\Profile.jsx:837] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:852] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:869] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:888] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:910] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Profile.jsx:927] [Marker] Matched 'group' in line: <div className="profile__form-group">
+[frontend\src\pages\Register.jsx:49] [Marker] Matched 'College' in line: // College ID validation
+[frontend\src\pages\Register.jsx:51] [Marker] Matched 'College' in line: newErrors.collegeId = "College ID is required";
+[frontend\src\pages\Register.jsx:53] [Marker] Matched 'College' in line: newErrors.collegeId = "College ID must be at least 3 characters";
+[frontend\src\pages\Register.jsx:201] [Marker] Matched 'college' in line: <motion.p variants={itemVariants}>Join Campus Exchange with your college credentials</motion.p>
+[frontend\src\pages\Register.jsx:218] [Marker] Matched 'group' in line: <motion.div className="form-group" variants={itemVariants} initial="hidden" animate="visible">
+[frontend\src\pages\Register.jsx:248] [Marker] Matched 'group' in line: <motion.div className="form-group" variants={itemVariants} initial="hidden" animate="visible">
+[frontend\src\pages\Register.jsx:249] [Marker] Matched 'College' in line: <label htmlFor="email">College Email</label>
+[frontend\src\pages\Register.jsx:254] [Email] Found emails: your.name@college.edu in line: placeholder="your.name@college.edu"
+[frontend\src\pages\Register.jsx:254] [Marker] Matched 'college' in line: placeholder="your.name@college.edu"
+[frontend\src\pages\Register.jsx:278] [Marker] Matched 'group' in line: <motion.div className="form-group" variants={itemVariants} initial="hidden" animate="visible">
+[frontend\src\pages\Register.jsx:309] [Marker] Matched 'College' in line: {/* College ID */}
+[frontend\src\pages\Register.jsx:310] [Marker] Matched 'group' in line: <motion.div className="form-group" variants={itemVariants} initial="hidden" animate="visible">
+[frontend\src\pages\Register.jsx:311] [Marker] Matched 'Roll' in line: <label htmlFor="collegeId">College ID / Roll Number</label>
+[frontend\src\pages\Register.jsx:311] [Marker] Matched 'College' in line: <label htmlFor="collegeId">College ID / Roll Number</label>
+[frontend\src\pages\Register.jsx:339] [Marker] Matched 'group' in line: <motion.div className="form-group" variants={itemVariants} initial="hidden" animate="visible">
+[frontend\src\pages\Register.jsx:397] [Marker] Matched 'group' in line: <motion.div className="form-group" variants={itemVariants} initial="hidden" animate="visible">
+[frontend\src\pages\Register.jsx:444] [Marker] Matched 'college' in line: <span>Use your college email and ID for verification. Your phone number will be shared with sellers when you book items.</span>
+[frontend\src\pages\ResetPassword.jsx:209] [Marker] Matched 'group' in line: className="form-group"
+[frontend\src\pages\ResetPassword.jsx:256] [Marker] Matched 'group' in line: className="form-group"
+[frontend\src\styles\auth.css:122] [Marker] Matched 'group' in line: .form-group {
+[frontend\src\styles\auth.css:128] [Marker] Matched 'group' in line: .form-group label {
+[frontend\src\styles\Dashboard.css:1468] [Marker] Matched 'group' in line: .cf-group {
+[frontend\src\styles\Dashboard.css:1474] [Marker] Matched 'group' in line: .cf-group:last-of-type { margin-bottom: 1.25rem; }
+[frontend\src\styles\Dashboard.css:1476] [Marker] Matched 'group' in line: .cf-group label {
+[frontend\src\styles\Dashboard.css:1484] [Marker] Matched 'group' in line: .cf-group input,
+[frontend\src\styles\Dashboard.css:1485] [Marker] Matched 'group' in line: .cf-group textarea {
+[frontend\src\styles\Dashboard.css:1496] [Marker] Matched 'group' in line: .cf-group input:focus,
+[frontend\src\styles\Dashboard.css:1497] [Marker] Matched 'group' in line: .cf-group textarea:focus {
+[frontend\src\styles\Dashboard.css:1502] [Marker] Matched 'group' in line: .cf-group textarea { font-family: var(--font-body); }
+[frontend\src\styles\form.css:2] [Marker] Matched 'group' in line: .form-group {
+[frontend\src\styles\form.css:9] [Marker] Matched 'group' in line: .form-group input,
+[frontend\src\styles\form.css:10] [Marker] Matched 'group' in line: .form-group textarea {
+[frontend\src\styles\form.css:22] [Marker] Matched 'group' in line: .form-group input:focus,
+[frontend\src\styles\form.css:23] [Marker] Matched 'group' in line: .form-group textarea:focus {
+[frontend\src\styles\global.css:242] [Marker] Matched 'group' in line: .form-group {
+[frontend\src\styles\Profile.css:636] [Marker] Matched 'group' in line: .profile__form-group {
+[frontend\src\styles\Profile.css:640] [Marker] Matched 'group' in line: .profile__form-group label {
+[frontend\src\styles\Profile.css:650] [Marker] Matched 'group' in line: .profile__form-group input,
+[frontend\src\styles\Profile.css:651] [Marker] Matched 'group' in line: .profile__form-group select {
+[frontend\src\styles\Profile.css:662] [Marker] Matched 'group' in line: .profile__form-group input:focus,
+[frontend\src\styles\Profile.css:663] [Marker] Matched 'group' in line: .profile__form-group select:focus {
+[frontend\src\styles\Profile.css:669] [Marker] Matched 'group' in line: .profile__form-group input::placeholder {

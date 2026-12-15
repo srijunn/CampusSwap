@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Production builds
+build/
+dist/
+frontend/build/
+
+# Environment files (never push secrets to git)
+.env
+.env*
+!.env.example
+frontend/.env
+backend/.env
+
+# Misc
+.DS_Store
+*.log
